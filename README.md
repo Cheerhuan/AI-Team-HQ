@@ -1,3 +1,7 @@
+# AI-Team-HQ
+
+Standardized via Hermes Agent Template
+
 # AI Team HQ
 
 視覺化 AI Agent 團隊管理中心，讓您的 Agent 團隊在虛擬辦公室中協作。
